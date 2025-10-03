@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>ads_jason1</key>
+        {
+        "BannerMain": false,
+        "BannerListing": false,
+        "BannerSetting": false,
+        "InertialMain": false,
+        "InertialSplash": false,
+        "NativeExit": false,
+        "App_open_splash":false,
+        "overall_app_open":false,
+        "splash_native":false
+        }
+    </entry>
+</defaultsMap>

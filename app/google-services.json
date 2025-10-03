@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96355301234",
+    "project_id": "gps-map-camera-3843f",
+    "storage_bucket": "gps-map-camera-3843f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96355301234:android:49c99b7fcbd3817ecf8feb",
+        "android_client_info": {
+          "package_name": "com.smbapps.cameragpsphotomaker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxXNmJxggPO2D6c5VUBZsHsazmiFznSX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

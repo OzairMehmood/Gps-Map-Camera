@@ -1,0 +1,11 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/grey" /> <!-- Set the background color -->
+    <corners android:radius="16dp" /> <!-- Set the corner radius -->
+    <stroke
+        android:color="@color/blue"
+        android:width="@dimen/_2sdp">
+
+    </stroke>
+    <!-- Blue color for the border -->
+    <!-- Border thickness -->
+</shape>

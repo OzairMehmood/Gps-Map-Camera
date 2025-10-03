@@ -1,0 +1,6 @@
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Allow access to the external storage -->
+    <external-path
+        name="external_files"
+        path="." />
+</paths>

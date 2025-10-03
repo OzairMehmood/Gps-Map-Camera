@@ -1,0 +1,7 @@
+<resources>
+    <string name="test_banner_id">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="test_collapsableBanner_id">ca-app-pub-3940256099942544/2014213617</string>
+    <string name="test_openApp_id">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="test_Interstitial_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="test_native_id">ca-app-pub-3940256099942544/2247696110</string>
+</resources>
